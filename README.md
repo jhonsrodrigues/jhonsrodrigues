@@ -8,7 +8,17 @@
   <a href="https://jhonsrodrigues.com/contato">Contato</a>
 </p>
 
-Sou de Natal (RN) e trabalho com tecnologia desde 2010. Criei o [XYZ Tools](https://xyztools.app/), faço sites, organizo rotinas no Notion e publico materiais gratuitos para o dia a dia. Também estudo Eventos no IFRN.
+Sou de Natal (RN), estudo programação desde os 13 anos e trabalho com tecnologia desde 2010. Meu foco é o frontend: construo sites com HTML, Astro e TypeScript, a parte que as pessoas veem e usam.
+
+<p>
+  <img src="imagens/html5.png" alt="HTML5" height="40">
+  <img src="imagens/astro.png" alt="Astro" height="40">
+  <img src="imagens/typescript.png" alt="TypeScript" height="40">
+</p>
+
+Uso inteligência artificial para acelerar o desenvolvimento, mas a revisão é minha: confiro o código com atenção à privacidade, à acessibilidade e à segurança.
+
+Também criei o [XYZ Tools](https://xyztools.app/), organizo rotinas no Notion e publico materiais gratuitos para o dia a dia. Estudo Eventos no IFRN e quero me especializar em frontend.
 
 Gosto de entender como as coisas funcionam por dentro e de deixar tudo mais simples para quem vai usar.
 
