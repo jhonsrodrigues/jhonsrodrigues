@@ -18,7 +18,7 @@ Sou de Natal (RN), estudo programação desde os 13 anos e trabalho com tecnolog
 
 Uso inteligência artificial para acelerar o desenvolvimento, mas a revisão é minha: confiro o código com atenção à privacidade, à acessibilidade e à segurança.
 
-Também criei o [XYZ Tools](https://xyztools.app/), organizo rotinas no Notion e publico materiais gratuitos para o dia a dia. Estudo Eventos no IFRN e quero me especializar em frontend.
+Também criei o [XYZ Tools](https://xyztools.app/), organizo rotinas no Notion e publico materiais gratuitos para o dia a dia. Estudo Eventos no IFRN, onde sou bolsista do Laboratório de Produção em Eventos, e quero me especializar em frontend.
 
 Gosto de entender como as coisas funcionam por dentro e de deixar tudo mais simples para quem vai usar.
 
@@ -48,11 +48,20 @@ Prontos para baixar, imprimir e compartilhar.
   </tr>
 </table>
 
+## Onde tudo começou
+
+Tive câncer na infância. Durante o tratamento, fui acolhido pela [Casa Durval Paiva](https://www.casadurvalpaiva.org.br/), em Natal, uma instituição que recebe crianças com câncer e suas famílias. Foi lá que usei um computador pela primeira vez. Foi paixão à primeira vista.
+
+Aos 10 anos, recebi lá o meu certificado de informática. Já sabia usar o Windows e o pacote Office e fazer manutenção de redes. Aos 13, comecei a estudar programação.
+
+Anos depois, voltei como professor voluntário. De 2022 a 2023, montei o curso de informática, criei os materiais e dei aulas para crianças e adolescentes em tratamento, no mesmo lugar onde aprendi.
+
 ## Por onde passei
 
 - **Pesquisa e educação:** fui bolsista do CNPq no Instituto Santos Dumont, em Natal. Participei de pesquisas sobre interface cérebro-máquina e dei oficinas de ciência e comunicação para o ensino médio.
 - **Sistemas:** participei da implantação do sistema de gestão do instituto, treinei a equipe e criei relatórios em SQL.
 - **Operações digitais:** trabalho com grandes plataformas desde 2018, passando por atendimento, pagamentos e segurança.
+- **Mapas:** desde 2011, sou voluntário no Foursquare, onde reviso e corrijo informações de lugares. Sou Superuser nível 5.
 
 ## Vamos conversar?
 
