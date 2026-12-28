@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="imagens/banner.png" alt="Jhons Rodrigues. Tecnologia mais simples para quem vai usar." width="100%">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="imagens/banner.png">
+    <img src="imagens/banner-animado.svg" alt="Jhons Rodrigues. Tecnologia mais simples para quem vai usar." width="100%">
+  </picture>
 </p>
 
 <p align="center">
