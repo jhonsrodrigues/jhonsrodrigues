@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jhonsrodrigues.com">Site</a> ·
-  <a href="https://www.linkedin.com/in/jhonsrodrigues/">LinkedIn</a> ·
-  <a href="https://jhonsrodrigues.com/contato">Contato</a>
+  <a href="https://jhonsrodrigues.com"><img src="imagens/botao-site.png" alt="Site" height="48"></a>
+  <a href="https://www.linkedin.com/in/jhonsrodrigues/"><img src="imagens/botao-linkedin.png" alt="LinkedIn" height="48"></a>
+  <a href="https://jhonsrodrigues.com/contato"><img src="imagens/botao-contato.png" alt="Contato" height="48"></a>
 </p>
 
 Sou de Natal (RN), estudo programação desde os 13 anos e trabalho com tecnologia desde 2010. Meu foco é o frontend: construo sites com HTML, Astro e TypeScript, a parte que as pessoas veem e usam.
